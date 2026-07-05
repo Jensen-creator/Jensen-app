@@ -1,0 +1,5 @@
+{
+  "wake_word": "hey computer",
+  "energy_threshold": 300,
+  "phrase_time_limit": 4
+}
